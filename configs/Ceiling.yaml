@@ -1,0 +1,49 @@
+# Ceiling: roll over in the air, stick to the ceiling, touch the marker on it, let go and park below. As configs/Wall.yaml, except for the level and the length.
+# Start it with: make train RUN=Ceiling_s1 CONFIG=configs/Ceiling.yaml PARENT=Roll_s1
+
+rocketcar:                # read by rocketcar.train and passed to the app; not part of ML-Agents
+  level: Ceiling
+  cars: 50                # in every process
+  difficulty: 0.0         # at the start; 0 is easy, 1 the hardest
+  adapt: true             # then follow the success rate
+  practice: 0.7           # share of the episodes that start on the way up to the ceiling, on it, on the way down or close to the goal; never in tests
+  patience: 0.0           # seconds after which training cuts off an episode in which nothing gets better; 0 for never
+
+behaviors:
+  RocketCar:
+    trainer_type: ppo_diag
+    hyperparameters:
+      batch_size: 2048
+      buffer_size: 40960
+      learning_rate: 3.0e-4
+      learning_rate_schedule: linear
+      beta: 5.0e-3
+      beta_schedule: linear
+      epsilon: 0.2
+      epsilon_schedule: linear
+      lambd: 0.95
+      num_epoch: 3
+    network_settings:
+      normalize: true
+      hidden_units: 256
+      num_layers: 3
+    reward_signals:
+      extrinsic:
+        gamma: 0.995
+        strength: 1.0
+    time_horizon: 128
+    max_steps: 40000000     # an hour alone, one and three quarters beside another run. An attempt takes twice as long as on Roll
+    summary_freq: 50000
+    checkpoint_interval: 800000
+    keep_checkpoints: 60
+
+env_settings:
+  num_envs: 4
+  timeout_wait: 60
+
+engine_settings:
+  time_scale: 20
+  no_graphics: true
+
+torch_settings:
+  device: cpu

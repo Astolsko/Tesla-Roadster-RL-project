@@ -1,0 +1,22 @@
+# Direct dependencies, in the versions that ML-Agents 4.1.0 works with. The exact full set is in requirements.lock.txt.
+# mlagents-envs and mlagents are installed separately, from third_party/ml-agents (see scripts/setup.sh).
+grpcio==1.53.2
+protobuf==3.20.3
+numpy==1.23.5
+torch==2.8.0
+onnx==1.15.0
+onnxruntime==1.23.2
+tensorboard==2.20.0
+gymnasium==1.4.0
+pettingzoo==1.27.0
+h5py==3.16.0
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.9
+seaborn==0.13.2
+pillow==12.3.0
+setuptools==80.10.2
+psutil
+pytest
+tqdm
+pyyaml

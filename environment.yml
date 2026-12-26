@@ -1,0 +1,9 @@
+# Conda layer only. Python packages come from requirements.txt through pip (see scripts/setup.sh).
+name: rocketcar
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10.12
+  - pip
+  - ffmpeg

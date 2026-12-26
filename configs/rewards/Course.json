@@ -1,0 +1,15 @@
+{
+  "success": 1.0,
+  "progress": 0.4,
+  "checkpoint": 0.4,
+  "align": 0.1,
+  "contact": 0.1,
+  "landing": 0.0,
+  "time": -0.3,
+  "scrape": -0.5,
+  "fall": -1.0,
+  "crash": -0.2,
+  "flipped": -0.2,
+  "centre": 0.3,
+  "approach": 0.0
+}

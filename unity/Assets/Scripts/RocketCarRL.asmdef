@@ -1,0 +1,6 @@
+{
+  "name": "RocketCarRL",
+  "rootNamespace": "RocketCarRL",
+  "references": ["Unity.ML-Agents", "Unity.Mathematics", "Unity.Burst", "Unity.Collections"],
+  "autoReferenced": true
+}

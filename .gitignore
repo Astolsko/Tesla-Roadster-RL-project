@@ -1,0 +1,45 @@
+# Trained brains are never published: docs/training.md says how to make them
+*.onnx
+*.pt
+
+# Everything that is made here and can be made again
+/artifacts/
+/checkpoints/
+/checkpoints_bench/
+/builds/
+/logs/
+/third_party/
+
+# Unity
+/unity/[Ll]ibrary/
+/unity/[Tt]emp/
+/unity/[Ll]ogs/
+/unity/[Oo]bj/
+/unity/[Uu]ser[Ss]ettings/
+/unity/*.csproj
+/unity/*.sln
+/unity/*.slnx
+/unity/.vs/
+/unity/.vscode/
+/unity/.utmp/
+# Written by Assets/Editor/ProjectSetup.cs before every build
+/unity/Assets/Generated/
+/unity/Assets/Generated.meta
+/unity/Assets/StreamingAssets/
+/unity/Assets/StreamingAssets.meta
+# Timer files that ML-Agents writes whenever tests run
+/unity/Assets/ML-Agents/
+/unity/Assets/ML-Agents.meta
+# Scenes that Unity keeps here while tests run, and leaves behind if they are interrupted
+/unity/Assets/InitTestScene*
+# Extra seats at the Unity project, for running tests side by side; see scripts/unity_copy.sh
+/.unity_*/
+
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Personal
+.DS_Store
+/.claude/

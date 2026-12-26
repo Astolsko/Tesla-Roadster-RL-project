@@ -1,0 +1,19 @@
+# Installed into the conda env with: pip install -e python --no-deps --no-build-isolation (scripts/setup.sh does it).
+# Being installed is what lets mlagents-learn find the trainer and the log writer below.
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocketcar"
+version = "0.1.0"
+requires-python = ">=3.10,<3.11"
+
+[project.entry-points."mlagents.trainer_type"]
+ppo_diag = "rocketcar.ppo_diag:get_type_and_setting"
+
+[project.entry-points."mlagents.stats_writer"]
+csv = "rocketcar.csv_stats:get_stats_writers"
+
+[tool.setuptools]
+packages = ["rocketcar"]

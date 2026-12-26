@@ -1,0 +1,9 @@
+{
+  "name": "RocketCarRL.PlayModeTests",
+  "rootNamespace": "RocketCarRL.Tests",
+  "references": ["RocketCarRL", "Unity.ML-Agents", "Unity.Mathematics", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "RocketCarRL.Editor",
+  "rootNamespace": "RocketCarRL",
+  "references": ["RocketCarRL", "Unity.ML-Agents", "Unity.Mathematics"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
